@@ -26,6 +26,7 @@ The **Muscular Dystrophy Ward Virtual Patients Association** is a virtual group 
 
 | ファイル | 内容 |
 |---|---|
+| [`docs/20260906_yakumo_hospital_relocation.md`](docs/20260906_yakumo_hospital_relocation.md) | **八雲病院の機能移転（2015–2020）** ── 北海道の事例。同じ国立病院機構のまま、単独の療養所が総合病院併設の一病棟になったことで退院が起き始めた経緯の基礎資料 |
 | [`docs/20260615_legal_analysis_active_consultation.md`](docs/20260615_legal_analysis_active_consultation.md) | **入院者の地域移行希望を医療機関が能動的・体系的に聴取する義務** ── 法的根拠分析メモ（CRPD、CRPD委員会脱施設化ガイドライン2022、対日本国総括所見2022、日本国内法） |
 | [`docs/20260306_statement_life_sustaining_treatment.md`](docs/20260306_statement_life_sustaining_treatment.md) | 「生命維持治療の中止・差し控えに関するガイドライン」への声明文（2026年3月6日） |
 | [`docs/20240123_founding_greeting.md`](docs/20240123_founding_greeting.md) | 結成にあたっての挨拶文（2024年1月23日、山谷） |
